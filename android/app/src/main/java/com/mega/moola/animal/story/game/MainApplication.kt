@@ -1,4 +1,4 @@
-package com.megamoolaanimalstorygame
+package com.mega.moola.animal.story.game
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.megamoolaanimalstorygame
+package com.mega.moola.animal.story.game
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
